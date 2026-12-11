@@ -1,15 +1,13 @@
 {
   "domain": "simon_mobile",
   "name": "SIMon mobile",
-  "codeowners": [
-    "@teddybaerd"
-  ],
+  "codeowners": ["@teddybaerd"],
   "config_flow": true,
   "dependencies": [],
-  "documentation": "https://github.com/teddybaerd/homeassistant-simon-mobile",
+  "documentation": "https://github.com/teddybaerd/SIMon-mobile-Homeassistant",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/teddybaerd/homeassistant-simon-mobile/issues",
+  "issue_tracker": "https://github.com/teddybaerd/SIMon-mobile-Homeassistant/issues",
   "requirements": [],
   "version": "0.1.0"
 }
